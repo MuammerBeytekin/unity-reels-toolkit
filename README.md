@@ -10,6 +10,7 @@ Kod veya yapay zekâ araçlarını ileri seviyede bilmesen bile her bölümdeki 
 
 | Bölüm | Konu | İçerik | Prompt & Rehber |
 | :--- | :--- | :--- | :--- |
+| **EP01** | **Unity MCP Otomatik Kurulum** | `Git`, `Python`, `uvx`, Package Manager (`com.coplaydev.unity-mcp`), Antigravity / Cursor / Claude bağlantısı ve ilk test | [EP01_UnityMCP_Otomatik_Kurulum.md](EP01_UnityMCP_Kurulum/EP01_UnityMCP_Otomatik_Kurulum.md) |
 | **EP02** | **Oyun Hissi (Game Feel)** | Coyote Time (`0.15s`), Jump Buffer (`0.12s`), Sert Düşüş Yerçekimi (`2.4x`), Low Jump Cut (`2.0x`), Collider dostu Squash & Stretch ve URP Landing Dust parçacığı | [EP02_GameFeel_AI_Prompt.md](EP02_GameFeel/EP02_GameFeel_AI_Prompt.md) |
 | **EP03** | **Kamera Hissi** | Dinamik takip, screen shake, look-ahead *(Yakında)* | `Yakında` |
 
